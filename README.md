@@ -33,7 +33,7 @@ because AI features shouldn't be a black box.
 
 ## Get in touch
 
-- **Upwork**: [View profile](https://www.upwork.com/freelancers/~tomoyukik) — AI / Automation freelancer
+- **Upwork**: [View profile](https://www.upwork.com/freelancers/~0162fc1c9611ccb53f) — AI / Automation freelancer
 - **Fiverr**: [@tomoyuki_dev](https://www.fiverr.com/tomoyuki_dev) — Gigs for quick turnaround
 - **Contact via GitHub**: Open an issue on any repository
 
