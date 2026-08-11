@@ -1,51 +1,44 @@
 # Tomoyuki K.
 
-**AI / LLM / Automation** — Python, TypeScript, Claude & OpenAI integrations.
+**Native Japanese localization QA for apps, SaaS, and AI-generated UI**
 
-Production-grade code without framework lock-in. I ship RAG systems, agents, and
-extraction pipelines that are transparent, debuggable, and maintainable —
-because AI features shouldn't be a black box.
+I review existing Japanese product text for naturalness, clarity, tone,
+terminology consistency, and UI fit. Deliverables include suggested Japanese
+corrections and concise English reasons so product teams can evaluate each
+change without relying on an unexplained language judgment.
 
----
+I also handle EN→JA post-editing of existing machine or AI output and
+Japan-source research using traceable public Japanese-language sources. I work
+asynchronously through written messages and documents.
 
-## Featured Work
+## Localization work
 
-| Project | Tech | What makes it stand out |
+| Work | Scope | Evidence |
 |---|---|---|
-| [**rag-portfolio**](https://github.com/aomizuki0307/rag-portfolio) | Claude + OpenAI + ChromaDB | Every component built from primitives — no LangChain, no LlamaIndex |
-| [**extract-pipeline**](https://github.com/aomizuki0307/extract-pipeline) | Claude + FastAPI + Render | 6-stage document extraction with REST API + Web UI |
-| [**portfolio-system-improvement**](https://github.com/aomizuki0307/portfolio-system-improvement) | FastAPI + Redis | **328× performance improvement** via N+1 fixes, caching, and indexes |
-| [**agent-toolkit**](https://github.com/aomizuki0307/agent-toolkit) | Claude tool_use | ReAct agent in a ~60-line while-loop |
-| [**portfolio-assistant**](https://github.com/aomizuki0307/portfolio-assistant) | Discord + SSE | Bilingual (EN / JP) RAG chatbot with streaming |
-| [**playwright-portfolio-demo**](https://github.com/aomizuki0307/playwright-portfolio-demo) | Playwright + TS | Login automation, `storageState`, multi-browser testing |
+| **FluentCleaner Japanese localization** | Native Japanese UI localization for the Modern and Classic Windows editions; 527 strings | [Public branch](https://github.com/aomizuki0307/FluentCleaner/tree/l10n/add-ja-jp) |
+| **Japanese AI / UI QA sample** | Issue table with corrections, severity, issue type, and English rationale | [Fiverr profile](https://www.fiverr.com/tomoyuki_dev) |
 
----
+## Product and engineering context
 
-## Tech Stack
+My Python, TypeScript, AI, and web-development background helps me review UI
+text in product context, including placeholders, error states, terminology,
+user flows, and implementation constraints.
 
-- **Primary**: Python 3.11+, TypeScript, Node.js
-- **AI / LLM**: Anthropic Claude, OpenAI, ChromaDB, Pydantic v2
-- **Web**: FastAPI, Next.js, React
-- **Automation**: Playwright, Selenium, GitHub Actions
-- **Infra**: Docker, Render, Vercel
+| Project | What it demonstrates |
+|---|---|
+| [**extract-pipeline**](https://github.com/aomizuki0307/extract-pipeline) | AI document workflow with a REST API and Web UI |
+| [**portfolio-assistant**](https://github.com/aomizuki0307/portfolio-assistant) | Bilingual EN/JA RAG chatbot with streaming |
+| [**playwright-portfolio-demo**](https://github.com/aomizuki0307/playwright-portfolio-demo) | Browser automation and UI testing with Playwright |
+| [**visual-contract**](https://github.com/aomizuki0307/visual-contract) | Typed visual QA with deterministic checks |
 
----
+## Services and contact
 
-## Get in touch
-
-- **Upwork**: [View profile](https://www.upwork.com/freelancers/~0162fc1c9611ccb53f) — AI / Automation freelancer
-- **Fiverr**: [@tomoyuki_dev](https://www.fiverr.com/tomoyuki_dev) — Gigs for quick turnaround
-- **Contact via GitHub**: Open an issue on any repository
-
----
+- [LinkedIn](https://www.linkedin.com/in/tomoyuki-kanai/) — profile, samples, and written contact
+- [Fiverr](https://www.fiverr.com/tomoyuki_dev) — Japanese localization QA and Japan-source research
 
 ## 日本語
 
-**Tomoyuki K.** — AI / 自動化の個人開発者。
-
-LangChain などのフレームワークに依存せず、Claude / OpenAI の API を直接扱った
-**RAG・エージェント・抽出パイプライン**を「中身が見える・デバッグできる・
-保守できる」形で実装するのが得意です。
-
-クラウドワークス・ココナラでも受注可能です。上記の [Upwork / Fiverr] の
-リンクから、または各リポジトリの Issue からお気軽にご相談ください。
+海外のアプリ、SaaS、AI生成UIを対象に、既存の日本語テキストをレビューしています。
+自然さ、明確さ、トーン、用語の一貫性、UIへの収まりを確認し、修正案と英語の理由を
+セットで提示します。機械翻訳・AI出力の英日ポストエディット、日本語の一次情報を
+使った根拠付き調査にも対応します。連絡と納品は書面・非同期で行います。
