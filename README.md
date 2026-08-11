@@ -15,7 +15,7 @@ asynchronously through written messages and documents.
 
 | Work | Scope | Evidence |
 |---|---|---|
-| **FluentCleaner Japanese localization** | Native Japanese UI localization for the Modern and Classic Windows editions; 527 strings | [Draft pull request](https://github.com/builtbybel/FluentCleaner/pull/141) |
+| **FluentCleaner Japanese localization** | Native Japanese UI localization for the Modern and Classic Windows editions; 527 strings | [Pull request](https://github.com/builtbybel/FluentCleaner/pull/141) |
 | **Japanese AI / UI QA sample** | Issue table with corrections, severity, issue type, and English rationale | [Fiverr profile](https://www.fiverr.com/tomoyuki_dev) |
 
 ## Product and engineering context
